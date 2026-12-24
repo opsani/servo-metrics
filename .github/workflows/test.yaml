@@ -6,8 +6,8 @@ jobs:
     name: pytest
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2.3.4
-    - uses: actions/setup-python@v2.2.2
+    - uses: actions/checkout@5a4ac9002d0be2fb38bd78e4b4dbde5606d7042f # v2.3.4
+    - uses: actions/setup-python@dc73133d4da04e56a135ae2246682783cc7c7cb6 # v2.2.2
       with:
         python-version: '3.8'
         architecture: x64
@@ -16,7 +16,7 @@ jobs:
         pip install poetry==1.0.*
         poetry config virtualenvs.in-project true
     - name: Set up cache
-      uses: actions/cache@v2.1.5
+      uses: actions/cache@1a9e2138d905efd099035b49d8b7a3888c653ca8 # v2.1.5
       with:
         path: .venv
         key: venv-${{ runner.os }}-poetry-${{ hashFiles('**/poetry.lock') }}
